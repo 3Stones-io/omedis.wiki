@@ -76,6 +76,12 @@ If you're using Visual Studio Code or Cursor, consider installing [Live Share](h
 
 ---
 
-## The Elixirforum
+## Misc
+
+### The Elixirforum
 
 The Elixir community uses https://elixirforum.com to help each other. Create an account and ask questions. Don't be shy!
+
+### ChatGPT
+
+https://chatgpt.com and other LLMs are a great tool to learn Elixir and to improve. But be aware that Elixir and Phoenix is still fast moving development wise. Many LLMs use too old data to help you with current version. But it is always worth a try and LLMs are a great help for refactoring existing code.
