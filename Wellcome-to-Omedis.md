@@ -59,6 +59,6 @@ style J fill:#bfb,stroke:#333,stroke-width:4px
 ```
 
 ---
-> **Note**: This page is maintained by the HealthFlow team. For questions or suggestions, please open an issue or join our community discussions.
+> **Note**: This page is maintained by the 3Stones.io team. For questions or suggestions, please open an issue or join our community discussions.
 
 [Back to Home](./Home) | [Getting Started](./Getting-Started) | [Contributing](./Contributing)
