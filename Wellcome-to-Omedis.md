@@ -1,4 +1,4 @@
-# Welcome to HealthFlow! 🌟
+# Welcome to Omedis! 🌟
 
 Hello and welcome! 
 
