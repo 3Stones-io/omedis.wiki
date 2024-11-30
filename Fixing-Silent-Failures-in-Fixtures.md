@@ -17,6 +17,8 @@
      ```
    - This ensures that every `create_` call is wrapped in `{:ok, _} =` for consistent pattern matching.
 
+<img width="1274" alt="384625008-4a7553c0-c361-4b2d-b52d-8b22a32bca8e" src="https://github.com/user-attachments/assets/b93259c5-95f1-4fd6-86e9-ea82f8940f32">
+
 ---
 
 #### **Why It Matters**
