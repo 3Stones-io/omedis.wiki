@@ -1,0 +1,1 @@
+Always refer to [Contributing.md](https://github.com/3Stones-io/omedis/blob/main/CONTRIBUTING.md) before contributing to the codebase.
