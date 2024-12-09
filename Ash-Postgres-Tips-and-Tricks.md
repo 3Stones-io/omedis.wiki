@@ -24,7 +24,7 @@
 
 #### **Community Insights**
 - **Elixir Forum Discussions**:
-  - Questions about AshPostgres migration quirks are common in the Elixir community. Check out related discussions on platforms like [[ElixirForum](https://elixirforum.com/t/ash-snapshot-migration-system/67137)](https://elixirforum.com/t/ash-snapshot-migration-system/67137).
+  - Questions about AshPostgres migration quirks are common in the Elixir community. Check out related discussions on platforms like [ElixirForum](https://elixirforum.com/t/ash-snapshot-migration-system/67137).
 
 #### **Pro Tips**
 - For a thorough check of up-to-date snapshots, consider automating tasks to verify and squash snapshots regularly.
