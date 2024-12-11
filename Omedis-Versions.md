@@ -11,4 +11,4 @@ We use the semantic versioning for the Omedis app.
 
 In addition our major versions get a code name. We use Swiss city names for that.
 
-- 1.x.x Zürich
+- [1.x.x Zürich](https://github.com/3Stones-io/omedis/wiki/1.x.x-Zürich)
