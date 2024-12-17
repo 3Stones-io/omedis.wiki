@@ -52,7 +52,7 @@ end
 Now, calling `String.Chars.to_string(%MyApp.User{name: "Heidi"})` would return "Heidi" instead of raising an error.
 
 Now, you were displaying the user's name in a HEEX template, you would have it like this:
-```
+```elixir
 def render(assigns) do
   ~H"""
    <h1> to_string(@current_user) </h1>
