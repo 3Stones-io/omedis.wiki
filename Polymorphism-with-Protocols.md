@@ -1,3 +1,6 @@
+_Problem: we would like to display a user identification string for example a name or an email on a web page by converting the User struct to a string._
+
+_Solution:_
 Polymorphism is a programming concept where the same operation or function can behave differently depending on the type of input or object it is acting upon. It allows for runtime decisions about which specific implementation of a method or function to execute, based on the data's type or class. This promotes flexibility and reusability in code by enabling diverse behaviors for different objects while adhering to a common interface.
 
 In Elixir, polymorphism is achieved using protocols, which provide a mechanism for polymorphic dispatch. Protocols define a set of functions that can be implemented differently for various data types. For example, popular protocols in Elixir include `Enumerable` and `Collectable`.
