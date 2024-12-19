@@ -9,36 +9,34 @@ In Elixir, polymorphism is achieved using protocols, which provide a mechanism f
 A protocol is a module where functions are declared but not implemented. The implementation logic depends on the type of the first argument, which determines which implementation of the protocol is invoked. Here's an example of defining a protocol:
 
 ```elixir
-defprotocol String.Chars do
-  def to_string(term)
+defprotocol Phoenix.HTML.Safe do
+  def to_iodata(data)
 end
 ```
 In this example:
 
-- The protocol String.Chars declares a single function to_string/1 without implementing it.
-- At runtime, the type of the first argument (term) determines the specific implementation to be executed.
+- The protocol Phoenix.HTML.Safe declares a single function to_iodata/1 without implementing it.
+- At runtime, the type of the first argument (data) determines the specific implementation to be executed.
 
 ### Example Usage:
-If String.Chars is implemented for integers, you can call:
+If Phoenix.HTML.Safe is implemented for atoms, you can call:
 
 ```elixir
-String.Chars.to_string(1) # => "1"
+Phoenix.HTML.Safe.to_iodata(:atom)
 ```
 However, if you try to use the protocol on an unsupported type:
 
 ```elixir
-String.Chars.to_string(MyModule)
+Phoenix.HTML.Safe.to_iodata(MyModule)
 ```
 It raises an error because the protocol is not implemented for the given type.
 
 ## Implementing a Protocol
-To implement a protocol for a specific type, Elixir provides the `defimpl` macro. For example, implementing `String.Chars` for integers would look like this:
+To implement a protocol for a specific type, Elixir provides the `defimpl` macro. For example, implementing `Phoenix.HTML.Safe` for datetime would look like this:
 
 ```elixir
-defimpl String.Chars, for: Integer do
-  def to_string(term) do
-    Integer.to_string(term)
-  end
+defimpl Phoenix.HTML.Safe, for: NaiveDateTime do
+  defdelegate to_iodata(data), to: NaiveDateTime, as: :to_iso8601
 end
 ```
 - The `for:` option specifies the type for which the protocol is implemented. Valid types include `Tuple`, `Atom`, `List`, `Map`, `BitString`, `Integer`, `Float`, `Function`, `PID`, `Port`, or `Reference`, and custom modules like `MyApp.User`.
@@ -46,19 +44,19 @@ end
 
 ### Example: Custom Module Implementation
 ```elixir
-defimpl String.Chars, for: MyApp.User do
-  def to_string(user) do
-    user.name || user.email
+defimpl Phoenix.HTML.Safe, for: MyApp.User do
+  def to_iodata(user) do
+    user.full_name || Ash.CiString.value(user.email)
   end
 end
 ```
-Now, calling `String.Chars.to_string(%MyApp.User{name: "Heidi"})` would return "Heidi" instead of raising an error.
+Now, calling `Phoenix.HTML.Safe.to_iodata(%MyApp.User{name: "Heidi"})` would return a safe string to use in our HTML template.
 
 Now, you were displaying the user's name in a HEEX template, you would have it like this:
 ```elixir
 def render(assigns) do
   ~H"""
-   <h1> to_string(@current_user) </h1>
+   <h1> @current_user </h1>
   """
 end
 ```
