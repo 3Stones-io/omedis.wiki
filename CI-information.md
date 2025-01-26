@@ -1,5 +1,4 @@
-# Typography
-## Font Type - Open sans
+# Typography: Font Type - Open sans
 Open Sans is a widely used humanist sans-serif typeface designed by Steve Matteson and released in 2011 by Google. It was created with usability and readability in mind, making it a favorite for web, print, and interface designs.
 
 ## Type scale
