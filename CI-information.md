@@ -91,4 +91,10 @@ Line height: 16px
 
 Letter spacing: 0.4%
 
+# Color
+
+Primary Green - #7BC46D
+
+![Primary green with color variations](https://www.figma.com/design/gP7GGknPfxlf75TOpd3YNo/Spitex-Bemeda-App?node-id=345-1324&t=YPYmH9hMc1Fbi5nr-4)
+
 
