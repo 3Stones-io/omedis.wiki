@@ -103,3 +103,6 @@ Letter spacing: 0.4%
 
 ![Warning](https://github.com/user-attachments/assets/ebc5988d-83d1-4b01-9a7a-cc66006f4903)
 
+# Color Usage
+
+![Frame 2179](https://github.com/user-attachments/assets/47194b8f-552f-4b26-8294-f48fc22a91ae)
