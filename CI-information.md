@@ -94,7 +94,7 @@ Letter spacing: 0.4%
 # Color
 
 Primary Green - #7BC46D
-
-![Primary green with color variations](https://www.figma.com/design/gP7GGknPfxlf75TOpd3YNo/Spitex-Bemeda-App?node-id=345-1324&t=YPYmH9hMc1Fbi5nr-4)
+ 
+![Primary green](https://github.com/user-attachments/assets/49fdf78b-be2d-4465-9150-ab9188dbd073)
 
 
