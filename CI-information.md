@@ -91,10 +91,15 @@ Line height: 16px
 
 Letter spacing: 0.4%
 
-# Color
-
-Primary Green - #7BC46D
+# Colors and Variations
  
 ![Primary green](https://github.com/user-attachments/assets/49fdf78b-be2d-4465-9150-ab9188dbd073)
 
+![Secondary blue](https://github.com/user-attachments/assets/5020384e-5ab0-477a-8da8-a02245c3479a)
+
+![Neutral](https://github.com/user-attachments/assets/a735d462-d875-4534-bc96-5ee8fd7c58c5)
+
+![Error](https://github.com/user-attachments/assets/4033a76c-0af9-4560-ac72-e4aefd19dfa8)
+
+![Warning](https://github.com/user-attachments/assets/ebc5988d-83d1-4b01-9a7a-cc66006f4903)
 
