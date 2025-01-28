@@ -91,18 +91,19 @@ Line height: 16px
 
 Letter spacing: 0.4%
 
-# Colors and Variations
+# Primitive Colors with Variations
  
-![Primary green](https://github.com/user-attachments/assets/49fdf78b-be2d-4465-9150-ab9188dbd073)
-
+![Primary Green](https://github.com/user-attachments/assets/d486ec50-a665-4532-ae81-fba38728e627)
 ![Secondary blue](https://github.com/user-attachments/assets/5020384e-5ab0-477a-8da8-a02245c3479a)
-
 ![Neutral](https://github.com/user-attachments/assets/a735d462-d875-4534-bc96-5ee8fd7c58c5)
-
 ![Error](https://github.com/user-attachments/assets/4033a76c-0af9-4560-ac72-e4aefd19dfa8)
-
 ![Warning](https://github.com/user-attachments/assets/ebc5988d-83d1-4b01-9a7a-cc66006f4903)
 
-# Color Usage
+# Light and Dark Mode Sample
 
-![Frame 2179](https://github.com/user-attachments/assets/47194b8f-552f-4b26-8294-f48fc22a91ae)
+![Frame 2179](https://github.com/user-attachments/assets/531b2528-45ac-43c9-83e7-445c67de15ef)
+
+# Semantic Colors
+
+![Semantic Colors](https://github.com/user-attachments/assets/afe1e449-4286-44bb-b21d-4ba2f770ed7c)
+
