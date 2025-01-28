@@ -105,5 +105,4 @@ Letter spacing: 0.4%
 
 # Semantic Colors
 
-![Semantic Colors](https://github.com/user-attachments/assets/afe1e449-4286-44bb-b21d-4ba2f770ed7c)
-
+![Semantic Colors](https://github.com/user-attachments/assets/a060a6fc-77e9-459e-bd8d-7dcdbfb65dca)
