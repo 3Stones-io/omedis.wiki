@@ -95,14 +95,15 @@ Letter spacing: 0.4%
  
 ![Primary Green](https://github.com/user-attachments/assets/d486ec50-a665-4532-ae81-fba38728e627)
 ![Secondary blue](https://github.com/user-attachments/assets/5020384e-5ab0-477a-8da8-a02245c3479a)
-![Neutral](https://github.com/user-attachments/assets/a735d462-d875-4534-bc96-5ee8fd7c58c5)
+![Neutral](https://github.com/user-attachments/assets/1d44f3a1-6459-432b-85a6-cba09aca4fa2)
 ![Error](https://github.com/user-attachments/assets/4033a76c-0af9-4560-ac72-e4aefd19dfa8)
 ![Warning](https://github.com/user-attachments/assets/ebc5988d-83d1-4b01-9a7a-cc66006f4903)
 
 # Light and Dark Mode Sample
 
-![Frame 2179](https://github.com/user-attachments/assets/531b2528-45ac-43c9-83e7-445c67de15ef)
+![Frame 2179](https://github.com/user-attachments/assets/2790c92b-83fc-4eac-af9f-43b34b4506ab)
 
 # Semantic Colors
 
-![Semantic Colors](https://github.com/user-attachments/assets/a060a6fc-77e9-459e-bd8d-7dcdbfb65dca)
+![Semantic Colors](https://github.com/user-attachments/assets/d0235f21-edd4-43de-a48f-605816f47d4a)
+
